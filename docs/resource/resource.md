@@ -1,5 +1,16 @@
 # Resources
 
+## UV
+
+Previously, there was the popular python package manager called Pip. Now, a
+newbie entered into the party and named him as UV. I do not know what the
+meaning of UV, so, please do not ask me. This package manger developed keeping
+in mind of fastness. So, you might end up having some stability issues and frequent
+update phenomena. One advantage of this tool is it make some cash so you do not
+have to download the packages from the internet again and again.
+
+I. **Installation Link**: [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/)
+
 ## WSL
 
 WSL, or Windows Subsystem for Linux in another important tool for machine learning
@@ -11,7 +22,7 @@ you with resources with ease.
 
 ### Installation
 
-I. Blog: [https://learn.microsoft.com/en-us/windows/wsl/install](https://learn.microsoft.com/en-us/windows/wsl/install)
+I. **Blog**: [https://learn.microsoft.com/en-us/windows/wsl/install](https://learn.microsoft.com/en-us/windows/wsl/install)
 
 ## Git
 
