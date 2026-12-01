@@ -2,12 +2,12 @@
 
 ## WSL
 
-WSL or Windows Subsystem for Linux in another important tool for machine learning
-project. It is especially required for those who uses windows operating system.
-Windows operating system is developed keeping in mind for the corporate or regular
-work. For developer Linux operating system is the go to tool. You can think of WSL
-as a kernel or in computer analogy as a motherboard which serve or provide you with
-resource with easiness.
+WSL, or Windows Subsystem for Linux in another important tool for machine learning
+projects. It is especially required for those who uses windows operating system.
+Windows operating system is developed keeping in mind corporate or regular
+work. For developers, the Linux operating system is the go-to tool. You can think
+of WSL as a kernel, or in computer analogy, as a motherboard which serves or provides
+you with resources with ease.
 
 ### Installation
 
@@ -15,8 +15,14 @@ I. Blog: [https://learn.microsoft.com/en-us/windows/wsl/install](https://learn.m
 
 ## Git
 
-Git is engine for collaboration which keeps track of changes that you made in
-your code. Now, many people
+Git is an engine for collaboration that keeps track of changes that you made in
+your code. Now, many people get confused with Git and GitHub. So, let me clear it.
+You can think of Git as some sort of mechanism, and GitHub as a drive, for example
+Google Drive or OneDrive. Google Drive keeps track of your changes, for example
+photo editing or new photo uploads or capturing any scenario using your camera, and then
+it uploads it to Google Drive so that you can access it from the cloud and do not have
+to run or think about data losing if your computer crashes. The resources for Git
+and GitHub come along. So, please check below for the resources.
 
 ## GitHub
 
